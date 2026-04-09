@@ -53,7 +53,7 @@ export default function App() {
 
       {/* Header */}
       <div style={{ textAlign: "center", marginBottom: 28 }}>
-        <div style={{ fontSize: 42, fontWeight: 900, letterSpacing: 6, background: "linear-gradient(90deg, #f472b8, #a78bfa, #38bdf8)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", marginBottom: 4, paddingBottom: 4, display: "inline-block" }}>
+        <div style={{ fontSize: 42, fontWeight: 900, letterSpacing: 6, background: "linear-gradient(90deg, #f472b8, #a78bfa, #38bdf8)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", marginBottom: 4, paddingBottom: 6, paddingTop: 6, display: "inline-block" }}>
           ZOOP
         </div>
         <div style={{ fontSize: 13, fontWeight: 600, letterSpacing: 4, color: "#475569", textTransform: "uppercase", marginBottom: 6 }}>
